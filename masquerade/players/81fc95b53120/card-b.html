@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Clara Hartwell — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Miss Clara Hartwell — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Miss Clara Hartwell</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<h2>Card B — Round 1: Secrets Surface</h2>
+<p><em>Open after the murder is announced. Your uncle is dead. You are shocked. You are also, God forgive you, relieved that the midnight announcement will never happen. Hide that second feeling as long as you can.</em></p>
+<p><strong>Two facts you know. Share them when they matter, not all at once.</strong></p>
+<p>Fact 1 — The pair of crested glasses:
+At the toast rehearsal at 8:40, your uncle's glass was one of a pair of tall glasses with the Hartwell crest and a silver rim, made for him and his late wife. The other glass of the pair is kept in the ballroom cabinet. In Round 1, say:</p>
+<blockquote>
+<p>"His glass is one of a pair. Crest, silver rim, made for him and my late aunt. The other sits in the ballroom cabinet. If a glass was changed, it would have to be changed for its twin, or no one would notice at a glance."</p>
+</blockquote>
+<p>Fact 2 — There are two wills in this house:
+Last Tuesday you went to the library for a book and saw Mr. Crowe at your uncle's desk with two documents side by side. Both began with the words "Last Will". He covered them fast. You told no one until now. Say:</p>
+<blockquote>
+<p>"I saw two wills on that desk last Tuesday. Two. Mr. Crowe put his hand over them the moment he saw me."</p>
+</blockquote>
+<p><strong>One question you must ask. Ask Captain Wexford, in front of at least one other person:</strong></p>
+<blockquote>
+<p>"Captain, before God and this company. Did my uncle promise you my dowry in writing, or only in words over brandy?"</p>
+</blockquote>
+<p>Watch what he does, not just what he says. If he looks at Mr. Crowe first, remember that.</p>
+<p><strong>One lie you may tell once:</strong>
+If someone asks whether you are engaged to anyone other than Wexford, you may say, once only:</p>
+<blockquote>
+<p>"I am engaged to Captain Wexford. My uncle arranged it. That is the whole of it."</p>
+</blockquote>
+<p>It is a lie. You are engaged by letter to another man. You may use this lie one time. After that, if you are asked again, either stay silent or tell the truth.</p>
+<p><strong>Reveal this in Round 1:</strong>
+Reveal that you did not choose the Wexford match. Say:</p>
+<blockquote>
+<p>"I did not choose this marriage. I agreed to it. There is a difference, and every woman in this room knows it."</p>
+</blockquote>
+<p><strong>Never reveal this unless you are confronted with it directly:</strong>
+Never admit you are secretly engaged, and never name the man, unless someone puts your own plea letter, or the assembled draft announcement naming your engagement, in front of you. If that happens, stop lying. Say:</p>
+<blockquote>
+<p>"Yes. Those are my words. I engaged myself, because no one asked me what I wanted. I did not kill my uncle to do it. His death does not free me. It ruins me, unless you believe me."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1359"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

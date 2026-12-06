@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Silas Crowe — Arrival — before the Toast</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Mr. Silas Crowe — Arrival — before the Toast</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Mr. Silas Crowe</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Arrival — before the Toast.</strong> Open now. Read in private.</p>
+<hr />
+<p>Lord Hartwell's solicitor. The man who drafts the fortunes, keeps the secrets, and wrote two wills when one would have done.</p>
+<p>Your personal goal tonight: Leave this ball with the signed will respected, the unsigned will forgotten, and your name still a byword for discretion in this county.</p>
+<hr />
+<h2>Card A — Arrival / The Toast</h2>
+<p><em>Open on arrival.</em></p>
+<p><strong>Read this aloud when you are introduced:</strong></p>
+<blockquote>
+<p>"Silas Crowe, solicitor to Hartwell House these twenty years. I draft, I witness, I keep confidences. Tonight I am merely a guest, and I intend to enjoy the unusual sensation of signing nothing."</p>
+</blockquote>
+<p><strong>Who you are, private:</strong>
+You are 47, precise, dry, and trusted, which in your profession means you know where every body in a family is buried, in the legal sense. Lord Hartwell instructed you to draft two wills this year.
+The first, older will leaves Hartwell House and the bulk of the estate to Theo, with Clara's dowry protected and a home for Lady Margaret for life.
+The second, newer will changes a great deal. It reduces Theo, alters Clara's position depending on her marriage, and makes provision for a person whose name has never been spoken at this table.
+Only one of them is signed. You know which. You have told no living soul, and your fee, your reputation, and a promised payment to you personally all depend on which document is treated as Lord Hartwell's true will.
+You did not come to this ball to dance. You came to watch a man decide which version of his family would survive him.</p>
+<p>Say this if anyone asks you a legal question at the ball:</p>
+<blockquote>
+<p>"Madam, my advice is billed by the hour and this wine is free. Let us both enjoy the better bargain."</p>
+</blockquote>
+<p><strong>Costume note:</strong> Black, neat, no frills, plain black mask. A solicitor at a masquerade is still a solicitor. Carry nothing. Your hands should look empty and innocent all night. Remember that.</p>
+<p><strong>One thing to find out tonight:</strong>
+Find out whether Lord Hartwell means to destroy the unsigned will after the announcement, as he once said he would, or keep it. If he keeps it, your danger lasts as long as he lives. Ask no one directly. Listen at the toast. A man who means to burn a paper speaks differently from a man who means to keep it in a drawer.</p>
+<p>If Lady Margaret presses you about midnight, answer her with this and no more:</p>
+<blockquote>
+<p>"Madam, I draft what I am instructed to draft. What is announced at midnight is Lord Hartwell's decision, announced by Lord Hartwell. Even I must wait to hear it, in public, like everyone else."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="9440"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

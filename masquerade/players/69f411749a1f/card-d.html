@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lady Margaret Hartwell — Round 3 — Confrontation</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Lady Margaret Hartwell — Round 3 — Confrontation</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Lady Margaret Hartwell</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 3 — Confrontation.</strong> Open only when the host says Round 3. Not before.</p>
+<hr />
+<h2>Card D — Round 3: Confrontation</h2>
+<p><em>Open at Round 3. Innocent version. There is no killer version for Lady Margaret.</em></p>
+<p><strong>You are innocent.</strong> You did not poison your brother in law. You did not touch his glass after you checked the tray at 8:30. You did not argue with him in the library at 8:15. At 8:15 you were in the ballroom with the musicians and the housekeeper, settling the order of dances, and both can confirm it if asked.</p>
+<p><strong>Your final statement. Use this when your turn comes:</strong></p>
+<blockquote>
+<p>"I had a secret, and he held it. That is a motive, I grant you, of the neatest kind. But consider what poison buys me. Exposure at midnight would have cost me a home. Murder before midnight costs me the same home, plus a trial, plus a rope. I am a vain woman, and a proud one, and I wrote foolish letters for money. I am not a stupid woman. Stupidity is what this murder required from anyone who hoped to profit by it, and I decline the honour."</p>
+</blockquote>
+<p><strong>Accusation guidance:</strong>
+- Start from your tray. At 8:30 the glass was correct and alone. By 9:40 it had killed him. The crime lives in those seventy minutes, and mostly at the 8:40 rehearsal, when every head in the ballroom turned to you as hostess. Who used your voice as their cover? That question will make someone in the room very uncomfortable. Ask it aloud.
+- Clear Nell on timing if the room will not. She entered the library at 9:10, an hour after the tray was left and half an hour after the rehearsal. Late hands do not pour early poison.
+- Follow Evidence Drop 3 paper to its owner. Do not be distracted by the loudest grief or the prettiest uniform.</p>
+<p><strong>If you are accused, answer with this:</strong></p>
+<blockquote>
+<p>"I checked the tray, I called the toast, I dealt the cards, and I can account for every minute anyone has asked me about. Can my accuser do the same for twenty to nine?"</p>
+</blockquote>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1892"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

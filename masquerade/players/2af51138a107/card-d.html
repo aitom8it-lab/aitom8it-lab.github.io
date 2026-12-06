@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Lydia Marsh — Round 3 — Confrontation</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Miss Lydia Marsh — Round 3 — Confrontation</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Miss Lydia Marsh</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 3 — Confrontation.</strong> Open only when the host says Round 3. Not before.</p>
+<hr />
+<h2>Card D — Round 3: Confrontation</h2>
+<p><em>Open at Round 3. Innocent version. There is no killer version for Lydia.</em></p>
+<p><strong>You are innocent.</strong> Of murder. You are guilty of carrying letters for three months and of hiding a piece of a torn page to protect a friend. Own those two things completely, and deny the murder completely. Half confessions will hang you. Whole honesty is your only defence.</p>
+<p><strong>Your final statement. Use this when your turn comes:</strong></p>
+<blockquote>
+<p>"I am an easy person to blame, because I carried the letters and I hid a torn piece, and I have finally been honest about both. So be precise with me. The poison was in the glass at twenty to nine. At ten past nine I was in this ballroom, where people saw me, and Nell, not I, was in the library with paper. I carried letters to save a friend from shame. The killer swapped a glass to save himself from ruin. If you cannot tell the difference between those two errands, God help every friend in this county."</p>
+</blockquote>
+<p><strong>Accusation guidance:</strong>
+- Accuse by the tray and the hour, not by who looks shifty. Nell looks shifty. She is innocent. Remember what that teaches you.
+- You and Clara are the two people who can prove the crested glasses are a pair, and that only a twin could be swapped in unnoticed. Use that together. If Clara speaks first, back her word for word on the pair.
+- If Evidence Drop 3 points to a debt note, a will, or a forged letter, name its owner plainly, even if your voice shakes. You have spent the night protecting people. Stop, for this one accusation.
+- Do not accuse Clara, ever. If the room turns on her, repeat her Round 2 line about courage and say: "She was going to refuse him at midnight in front of everyone. Poison is for people who cannot face a room. Clara was ready to face this one."
+- Do not accuse Nell, ever. She tore a page at 9:10 because she misread its opening. The glass was already swapped at 8:40.</p>
+<p><strong>If you are accused, answer with this and nothing extra:</strong></p>
+<blockquote>
+<p>"The hour clears me. The room clears me. I was in the ballroom, and the library visit you are describing was Nell's, by her own honest telling. What is left? That I loved my friend and acted foolishly for her. If that is a hanging matter tonight, then hang us all in order of affection."</p>
+</blockquote>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="3650"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

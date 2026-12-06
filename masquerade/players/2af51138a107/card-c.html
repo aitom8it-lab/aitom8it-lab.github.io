@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Lydia Marsh — Round 2 — The Evidence Folder</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Miss Lydia Marsh — Round 2 — The Evidence Folder</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Miss Lydia Marsh</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 2 — The Evidence Folder.</strong> Open only when the host says Round 2.</p>
+<hr />
+<h2>Card C — Round 2: The Evidence Folder</h2>
+<p><em>Open at Round 2. This is your hardest card. Read it twice before you speak.</em></p>
+<p><strong>New private information. The truth about the torn announcement, and about 9:10:</strong>
+At about 9:15 Nell Vane pressed Piece Two of a torn page into your hand in the ballroom and begged you to hide it in your dance card. You did. You read only that middle piece, and by itself it frightened you for Clara. You did not tear it, you did not go to the library to get it, and you have never entered the library tonight. Nell was the person in the library at 9:10, alone, with the desk and the papers. Your part in the pieces is only this: you are holding one, because a frightened girl trusted you with it.
+You have carried Clara's letters for three months. That is your secret, and it is quite enough. Do not let the room turn a piece you were <em>given</em> in the ballroom into a visit you never made.</p>
+<p>Say this in Round 2, before someone accuses you in worse words:</p>
+<blockquote>
+<p>"I will save you the trouble of catching me. I am holding a piece of that torn page. Nell gave it to me, here, in the ballroom, at about a quarter past nine, to hide in my dance card. I never went into the library. I touched no glass, no bottle, no wine there, because I was never there. Ask Clara and Theo who they saw go toward the library at ten past nine. It was not me."</p>
+</blockquote>
+<p><strong>How to react to Evidence Drop 2:</strong>
+- The torn announcement: The pieces are Lord Hartwell's own draft announcement, in his hand, not Clara's letter. If the room puts the pieces together, stand beside Clara while they read it. Say: "Read it all, not just the cruel opening. He was going to approve her choice. She did not need to plan a murder."
+- The will comparison: Say: "Wills are Mr. Crowe's country, not mine. I carry letters. I do not draft fortunes."
+- Dr. Vale's medicine log: Say: "If a log book with dates in it is guilt, then every careful man in England should flee the county tonight. His counts are correct, by the way. Read them."</p>
+<p><strong>Your true whereabouts, 9:10 to 9:40. This is the full truth. Do not add to it and do not trim it:</strong></p>
+<blockquote>
+<p>"At ten past nine I was in the ballroom, dancing, in sight of the room. At about a quarter past nine Nell gave me a piece of torn page to hide, here, not in any library. I went out to the terrace for air, came back in, danced the end of a set with Colonel Fairfax, and I was in the ballroom, in company, when the scream came at twenty to ten. I never entered the library tonight."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="3650"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Henry Vale — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Dr Henry Vale — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Dr Henry Vale</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<p><em>Open after the murder is announced. Edmund has been found dead in the library. It is poison, and everyone will look at you first. Expect it.</em></p>
+<p><strong>Two facts you know. Both are true. Share them when they help you:</strong></p>
+<ol>
+<li>
+<p><strong>The medicine cabinet was locked at 9:30, and your log is complete.</strong> You checked it yourself when you went to fetch your bag during the dancing, at about half past nine. Every bottle you brought to this house is accounted for in your medicine log. Nothing is missing. Nothing is short. If Edmund was poisoned, it was not with laudanum taken from that cabinet tonight.
+   You can say:</p>
+<blockquote>
+<p>"I checked the cabinet myself, not twenty minutes before he fell. My log is in the evidence folder. Count it. Please, count it."</p>
+</blockquote>
+</li>
+<li>
+<p><strong>Edmund was frightened this week, and it was not his health.</strong> When you called on Tuesday he gripped your wrist and said a line you have not been able to forget.
+   He said:</p>
+<blockquote>
+<p>"Henry, if I do not say it on Saturday, it will never be said, and two people in this house will pay for my silence."
+   He would not tell you who the two people were. You have wondered since whether one of them was Clara. You do not know. Do not pretend you do.</p>
+</blockquote>
+</li>
+</ol>
+<p><strong>One question you must ask. Ask Colonel Fairfax, by name, in front of at least one other person:</strong></p>
+<blockquote>
+<p>"Edward, you were in the corridor by the library at a quarter past eight. I saw your boots under the door light when I passed. Who was Edmund shouting at in there?"</p>
+</blockquote>
+<p>You did see boots. Heavy, polished, a soldier's boots. You did not see a face, and you did not hear a name. Fairfax was outside that door at 8:15, when the argument happened. What he heard, or will not say he heard, matters.</p>
+<p>Do not let him wave this away with a joke about honour. Ask once more, politely:</p>
+<blockquote>
+<p>"I am not asking you to betray him. He is dead. I am asking you to help catch who did it."</p>
+</blockquote>
+<p><strong>One lie you may tell, once only:</strong>
+If someone asks directly whether you have ever supplied laudanum to this house without writing it down, you may say, once:</p>
+<blockquote>
+<p>"Every drop I have ever brought here is in that log."</p>
+</blockquote>
+<p>It is not true. You know it. Lady Margaret knows it, because she has asked you for it herself, off the log, more than once. If she confronts you with a specific time and place, drop the lie at once and tell the truth (see below). A lie held too long will sink you. A lie dropped with shame will not.</p>
+<p><strong>Reveal freely:</strong>
+- That Edmund could not sleep, and had not for a year.
+- That you checked the cabinet and the log is complete for tonight.
+- That Edmund was frightened on Tuesday, and the exact words he said.</p>
+<p><strong>Never reveal, unless you are confronted with a specific fact:</strong>
+That you supplied laudanum off the log, for years, to Edmund and to Lady Margaret. Only admit a specific instance if someone names it. For example, if Lady Margaret says she asked you for a bottle last month for her nerves and you gave it, say:</p>
+<blockquote>
+<p>"Yes. That is true, and I am ashamed of the way I kept it. It is also true that bottle is still in her room, near full. Nell saw it there this evening. Ask her."
+That last detail is true. Nell Vane also knows it (see Nell, Card B). You are not the only witness to your own defence.</p>
+</blockquote>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="4842"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

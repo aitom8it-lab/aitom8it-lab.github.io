@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Clara Hartwell — Arrival — before the Toast</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Miss Clara Hartwell — Arrival — before the Toast</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Miss Clara Hartwell</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Arrival — before the Toast.</strong> Open now. Read in private.</p>
+<hr />
+<p>The niece. The bride-to-be. The girl who has already chosen someone else.</p>
+<p>Your personal goal tonight: Leave this ball free to marry the man you chose, without losing your home, your money, or Lydia.</p>
+<hr />
+<h2>Card A — Arrival / The Toast</h2>
+<p><em>Open on arrival. Keep the private part to yourself.</em></p>
+<p><strong>Read this aloud when you are introduced:</strong></p>
+<blockquote>
+<p>"Good evening. I am Clara Hartwell, Lord Hartwell's niece and ward. Tonight my uncle will announce my engagement, and everyone here seems very pleased about it. I hope, by midnight, they still are."</p>
+</blockquote>
+<p><strong>Who you are, private:</strong>
+You are 21. Your parents are dead. Your uncle took you in at 14 and has been kind in public and absolute in private. What he decides, happens. He decided you would marry Captain James Wexford. Wexford is handsome, polite, and a complete stranger to your heart.
+Three months ago you became engaged by letter to another man. You have never announced it. If your uncle forbids that match tonight, you lose your dowry, your place in this house, and any respectable future with the man you love.
+You will smile through this ball. You are good at smiling through things.</p>
+<p>Say this if anyone calls you a dutiful ward:</p>
+<blockquote>
+<p>"I have been dutiful for seven years. Do not mistake that for having no wishes of my own."</p>
+</blockquote>
+<p><strong>Costume note:</strong> Pale dress if you have one, white or gold mask, hair up. Carry a fan. You will want something to hide behind.</p>
+<p><strong>One thing to find out tonight:</strong>
+Find out whether your uncle has already read the letter that arrived for him today. If he has read it, everything changes before midnight. Watch his face at the toast. Ask Lydia, quietly, what she delivered and when.</p>
+<p>Ask Lydia this, word for word, when no one is close:</p>
+<blockquote>
+<p>"Lydia. The letter you carried for me last week. Did a second one come for my uncle today? Tell me the truth, even if it frightens me."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1359"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

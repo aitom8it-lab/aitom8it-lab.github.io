@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colonel Edward Fairfax — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Colonel Edward Fairfax — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Colonel Edward Fairfax</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<p><em>Open after the murder is announced.</em></p>
+<p><strong>Two facts you know. Both are true. Share them when they help you:</strong></p>
+<ol>
+<li>
+<p><strong>You were outside the library door at 8:15, and you heard the argument, muffled, through the door.</strong> You had gone to find Edmund to settle a stupid bet about the dancing order. You heard his voice, raised, saying, clearly:</p>
+<blockquote>
+<p>"You will not use this house, or this family, in that way. Not while I hold the keys to it."
+   And a second voice answered, too low and too muffled by the door and a passing servant with a tray for you to identify by sex, voice, height, clothing, scent, or any other trait. You will not guess at that voice in public. Too many lives hang on guesses tonight. What you will swear to is the line above, word for word, and that Edmund sounded angry.
+   That second voice was not Anna Reyes. Anna had a separate, earlier conversation with Edmund at about 7:50, before the ball, and she will tell it herself in Round 2. Back her on the time. Merging her 7:50 meeting with the 8:15 argument would be a false accusation built on a clock.
+   Dr Vale saw your boots under the door light at 8:15 (see Vale, Card B). If he asks you his question, do not deny being there. Denying a true, small thing will make the room doubt your big things. Your boots place you listening at the door, nothing more.</p>
+</blockquote>
+</li>
+<li>
+<p><strong>Edmund told you, last year, that he had written a fair account of the wartime road incident, to be opened when he was gone.</strong> You may say that much. You may say he included his own blame. That does Edmund credit, and you should let it.
+   You can say:</p>
+<blockquote>
+<p>"Whatever else he was, he meant to leave the record straight. A man planning that is not a man planning to die at his own party, and he did not do this to himself. Someone helped him. Find them."</p>
+</blockquote>
+</li>
+</ol>
+<p><strong>One question you must ask. Ask Mr Theo Hartwell, by name:</strong></p>
+<blockquote>
+<p>"Theo. Your father, your uncle, blast it, Edmund, told me last year he had put the family papers in order, will and all. Did he ever say to you that the will you expect is the will he signed?"
+Ask it like a friend of the family, not an interrogator. Theo's answer, and how fast he gives it, tells the room whether Theo knew the inheritance might change tonight. If he blusters, let him. Just note it, and repeat his exact words later if they change.</p>
+</blockquote>
+<p><strong>One lie you may tell, once only:</strong>
+If someone asks directly what the wartime incident was, in detail, you may say, once:</p>
+<blockquote>
+<p>"A convoy took a wrong road in bad weather. Men were cold and hungry for two days. It was war, not crime, and it has nothing to do with a poisoned glass."
+It is a smaller, cleaner version than the truth. It leaves out the signed order, the map, and the two men who never recovered. If someone produces a specific detail, a signature, a map, Edmund's own written words, drop the lie at once and say:
+"Very well. The full record, then, and I will not varnish it."
+Then tell the truth as Card A gives it. Edmund meant it to be told when he was gone. He is gone.</p>
+</blockquote>
+<p><strong>Reveal freely:</strong>
+- That you were at the library door at 8:15 and the exact line you heard.
+- That Edmund sounded ashamed, not afraid.
+- That Edmund meant to leave a fair written record of the war, and of himself.</p>
+<p><strong>Never reveal, unless confronted with a specific written detail:</strong>
+The full shape of the wartime bargain, the signed order, the unchecked map, and your part in the public account. Names of the two men who suffered stay private in all cases. They are not clues. They are men.</p>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="2427"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

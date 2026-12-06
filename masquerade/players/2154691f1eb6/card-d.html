@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Henry Vale — Round 3 — Confrontation</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Dr Henry Vale — Round 3 — Confrontation</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Dr Henry Vale</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 3 — Confrontation.</strong> Open only when the host says Round 3. Not before.</p>
+<hr />
+<p><em>INNOCENT VERSION. Open only when the audio host says Round 3.</em>
+<em>There is no killer version of this card. You are innocent in every game.</em></p>
+<p><strong>This is true, and you may now say all of it:</strong>
+You supplied laudanum off the log, for years, out of kindness and habit. You are sorry. You will answer for that to the family, and to your conscience. You did not put anything in any glass tonight, and no laudanum was taken or used as the poison: your counts are correct in your case and in the house chest, and your case stayed locked. You checked the cabinet at 9:30 and it was full and locked. You were dancing at 9:10, fetching your bag at 9:30, and at Edmund's side in the library moments after the alarm at 9:40.</p>
+<p>Your confession, such as it is. Say it standing, if you can:</p>
+<blockquote>
+<p>"I have one shame tonight, and I will say it before you name it. I gave this house laudanum and did not always write it down. That was wrong. It was also, every time, to help someone sleep. I did not kill my friend to keep that secret. I would have confessed the secret to save him."</p>
+</blockquote>
+<p><strong>Accusation guidance. You do not have to be right. You do have to reason from a clue:</strong>
+Look for three things. Motive is not enough, half the room has one.
+1. Who needed the midnight announcement stopped <em>tonight</em>, not just disliked it?
+2. Who was near the glasses at the toast rehearsal at 8:40, when the swap happened? The swap is the murder, not the argument.
+3. Whose story about 8:15 changed between Round 1 and Round 2?</p>
+<p>Good lines, whoever you accuse:</p>
+<blockquote>
+<p>"I have counted bottles all night because that is what I can prove. Count the minutes at twenty to nine. Who had the glasses, and who had the reason, in the same pair of hands?"
+"Doctor's habit. Do not tell me who hated him. Tell me who could have done it, at 8:40, and not been missed."</p>
+</blockquote>
+<p>If you are accused, do not get angry. Get specific. Log, cabinet, dancing, the sound of paper. Repeat them. Quiet specifics beat loud innocence.</p>
+<p><strong>Final vote:</strong> Vote for the person who fits 8:40 and the stopped announcement together. Say their name and one clue out loud when you vote.</p>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="4842"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colonel Edward Fairfax — Round 3 — Confrontation</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Colonel Edward Fairfax — Round 3 — Confrontation</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Colonel Edward Fairfax</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 3 — Confrontation.</strong> Open only when the host says Round 3. Not before.</p>
+<hr />
+<p><em>INNOCENT VERSION. Open only when the audio host says Round 3.</em>
+<em>There is no killer version of this card. You are innocent in every game.</em></p>
+<p><strong>This is true, and you may now say all of it:</strong>
+You kept a shameful wartime secret for thirty years because your friend asked you. You knew Anna Reyes was Edmund's daughter from the moment she arrived and you said nothing until Round 2, for the same reason. Silence was your loyalty and your fault, in that order. You did not poison Edmund. At 8:40, when the glasses were interfered with, you were in the ballroom arguing cheerfully about the dancing order with Lady Margaret, who will confirm it if asked, and at 9:10 you were losing at cards in front of witnesses.</p>
+<p>Your statement, if accused. Stand. Do not shout. A quiet colonel is more convincing than a loud one:</p>
+<blockquote>
+<p>"I have carried one man's shame for thirty years and nearly carried it past his grave out of habit. That makes me a fool, perhaps. It does not make me a poisoner. Poison is a coward's weapon used in a quiet minute. My minutes tonight were loud, witnessed, and mostly at a card table losing money."</p>
+</blockquote>
+<p><strong>Accusation guidance:</strong>
+You think in campaigns. Use that.</p>
+<blockquote>
+<p>"Forget who disliked the general. Armies always do. Who was at the supply point at the moment that mattered? Our moment is twenty to nine, at a tray of glasses, in a crowded room, which takes nerve and gloves and a reason that expired at midnight."
+Accuse the person who fits the tray and the midnight deadline together. Defend Nell if the room turns on her. You saw her in a hall with paper, not at a tray with a glass, and you should say so as your final contribution if she is in danger of being voted out:
+"I saw that girl with paper in a corridor. I did not see her with a glass, a bottle, or a tray, and neither did any of you. Vote on what was seen."</p>
+</blockquote>
+<p><strong>Final vote:</strong> Name, one clue, no speech. You have made enough speeches. Brevity from you will land.</p>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="2427"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

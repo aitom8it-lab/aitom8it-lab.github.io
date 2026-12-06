@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Henry Vale — Arrival — before the Toast</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Dr Henry Vale — Arrival — before the Toast</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Dr Henry Vale</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Arrival — before the Toast.</strong> Open now. Read in private.</p>
+<hr />
+<h2>The family physician</h2>
+<p><em>Core character. Always include him. He is the first person most rooms suspect, and he is innocent. Play him kind, flustered, and a little hurt that anyone could think it.</em></p>
+<p>Your personal goal tonight: <strong>Leave Hartwell House still trusted.</strong> You have served this family for nineteen years. One bad night could end that. A second goal, quieter: get the room to actually read your medicine log, counts and all, instead of accusing the doctor by habit. Then the log clears you, as it should.</p>
+<hr />
+<hr />
+<p><em>Open on arrival. Do not open Card B until the murder is announced.</em></p>
+<p><strong>Read this aloud when you are introduced:</strong></p>
+<blockquote>
+<p>"Good evening. Henry Vale. I have set two Hartwell bones, delivered one Hartwell baby, and buried, well. Let us not count the rest tonight. To Clara, and to a happy announcement."</p>
+</blockquote>
+<p>Keep it warm. Smile when you say it. People should like you at once.</p>
+<p><strong>Who you are, in private:</strong>
+You are 52. You live in the village, in a house that is too quiet since your wife died. The Hartwells are not just your patients. They are your Christmas dinner, your harvest supper, your whole social world.</p>
+<p>Lord Hartwell, Edmund to you when no one else is listening, has not slept well in a year. For years you have supplied laudanum to this house, in small amounts, and you did not always write it down. That was kindness at the time. Tonight it feels like a rope.</p>
+<p>You did not poison Edmund. You would have given him your own glass without thinking. Say that if you need to, and mean it.</p>
+<p>A line you can use all night:</p>
+<blockquote>
+<p>"I keep people alive for a living. Badly, sometimes, by the look of this room's opinion. But I do try."</p>
+</blockquote>
+<p><strong>Costume note:</strong> Dark coat, neat waistcoat, a doctor's small black bag if you have one. Silver or black mask. Carry a handkerchief. You will dab at your forehead when you are nervous. Do it often.</p>
+<p><strong>One thing to find out tonight:</strong>
+Whether anyone in this house still believes your drops were the poison, when your counts are correct in your case and in the house chest, your case stayed locked, and a man would taste laudanum in Madeira at the first mouthful and stop. The poison was a household preparation kept in the stillroom, available to anyone in the house that afternoon. It was not yours.</p>
+<p>Ask gently. Do not accuse yet. Just listen for who answers too fast.</p>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="4842"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

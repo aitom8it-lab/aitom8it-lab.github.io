@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Theo Hartwell — Round 3 — Confrontation</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Mr. Theo Hartwell — Round 3 — Confrontation</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Mr. Theo Hartwell</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 3 — Confrontation.</strong> Open only when the host says Round 3. Not before.</p>
+<hr />
+<h2>Card D — Round 3: Confrontation</h2>
+<p><em>Open at Round 3. Innocent version. There is no killer version for Theo.</em></p>
+<p><strong>You are innocent.</strong> You did not poison your uncle. You did not swap or fill any glass. At 8:15 you were in the passage outside the library with a bottle in your hand, and your Fact 1 above is the whole of your part in that argument. You heard it. You were not in it.</p>
+<p><strong>Your final statement. Use this when your turn comes:</strong></p>
+<blockquote>
+<p>"I am the easiest man in this room to accuse. I owed, I expected, I joked about both. But look at the hour. The poison was in that glass by twenty to nine, while I was fetching wine and listening at a door like a footman. I gain nothing from a dead uncle and a frozen will except a prison with better conversation. Find the man who needed silence at midnight. I needed a speech."</p>
+</blockquote>
+<p><strong>Accusation guidance:</strong>
+- Trust your own ears, and their limits. You heard a second voice at 8:15, low and controlled, and you could not tell whose it was. Hold that line even if a charming suspect tries to push you into naming a man or a woman. An honest witness who admits what the oak door hid is harder to break than one who invents.
+- Trust Nell's empty hands at 9:20. Clear her, loudly, and the room will have to move its suspicion back to 8:40, where it belongs.
+- If Evidence Drop 3 is paper, a will, a debt note, a letter, ask who in this room handles paper for a living, or who was desperate enough to write his desperation down.
+- Do not accuse Wexford only for being in debt. You are in debt. Debt is common tonight. A swapped glass is not.</p>
+<p><strong>If you are accused, answer with this:</strong></p>
+<blockquote>
+<p>"Ruined if he lived and changed the will, ruined if he died and froze it. I am the only man here for whom both speeches at midnight were a disaster. And yet, here I stand, with no poison and no plan. That should tell you something."</p>
+</blockquote>
+<hr /></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1080"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

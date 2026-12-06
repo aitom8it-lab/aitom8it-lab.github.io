@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Lydia Marsh — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Miss Lydia Marsh — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Miss Lydia Marsh</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<h2>Card B — Round 1: Secrets Surface</h2>
+<p><em>Open after the murder is announced. You are frightened, and not only for Clara. Keep laughing a little. It is what Lydia would do, and it will keep you from shaking.</em></p>
+<p><strong>Two facts you know.</strong></p>
+<p>Fact 1 — The pair of crested glasses, again, from a second pair of eyes:
+You polished glasses with the housekeeper before the ball because you like to be useful where no one important is watching. Lord Hartwell's Madeira is served in a pair of crested glasses, tall, with a silver rim, made for him and his late wife. One was set out for him; the other is kept in the ballroom cabinet. Say:</p>
+<blockquote>
+<p>"I dried those glasses myself before the ball. A pair, crest and silver rim, near twins. One set out for him, one in the cabinet. If anyone tries to tell you a different glass could be passed off for his, they are lying or guessing. Only its twin could do it, and no one would notice at a glance."</p>
+</blockquote>
+<p>Fact 2 — Today's letter arrived at four o'clock, sealed, by a rider who asked for no reply:
+You were in the hall when it came. You saw the rider, the sealed packet, and Lord Hartwell take it into the library himself. No servant carried it. Say:</p>
+<blockquote>
+<p>"The letter that has everyone whispering arrived at four o'clock, sealed, by a rider. Lord Hartwell took it into the library with his own hands. Whatever was in it, he read it alone, hours before any of us put on a mask."</p>
+</blockquote>
+<p><strong>One question you must ask. Ask Miss Clara Hartwell, in front of witnesses, even though it hurts:</strong></p>
+<blockquote>
+<p>"Clara. Look at me and answer in front of everyone. Did you write to your uncle today, or to anyone today, asking him to stop the announcement?"</p>
+</blockquote>
+<p>You already know she did not write today. Her answer clears her of sending the letter, and the room needs to hear it from her, not from you.</p>
+<p><strong>One lie you may tell once:</strong>
+If someone asks how Clara's letters to her chosen man travelled, you may say, once only:</p>
+<blockquote>
+<p>"By the ordinary post, I should think. Young ladies do write letters, you know. It is not yet a hanging offence."</p>
+</blockquote>
+<p>It is a lie. They travelled in your hands. Use it once. After that say: "Ask me about tonight. I will answer about tonight."</p>
+<p><strong>Reveal this in Round 1:</strong>
+Reveal that Clara did not choose Wexford, and that you knew it before tonight. Do not name the other man. Say:</p>
+<blockquote>
+<p>"Since we are telling truths in masks, here is one. Clara's heart was never in the Captain's keeping, and I have known it for months. She was going to refuse at midnight, to his face, like a woman, not run from it like a poisoner. I would have stood beside her while she did it."</p>
+</blockquote>
+<p><strong>Never reveal this unless you are confronted with it directly:</strong>
+Never admit you carried the secret engagement letters, and never name Clara's chosen man, unless someone confronts you with Clara's plea letter, with the music folder, the glove box, or a date you carried one. If that happens, say:</p>
+<blockquote>
+<p>"Yes. I carried them. Every one. She wrote honestly to a man she chose, and I carried her words because this house left her no honest post. Carry a letter, hang for a murder? Is that the arithmetic of this room tonight?"</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="3650"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

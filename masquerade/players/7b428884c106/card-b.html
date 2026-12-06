@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Theo Hartwell — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+.banner{background:#292524;color:#f5f0e8;padding:10px 14px;border-radius:10px;font-size:14px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Mr. Theo Hartwell — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Mr. Theo Hartwell</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<h2>Card B — Round 1: Secrets Surface</h2>
+<p><em>Open after the murder is announced. Your first thought was for yourself. Your second thought, to your credit, was for Clara.</em></p>
+<p><strong>Two facts you know.</strong></p>
+<p>Fact 1 — You heard the 8:15 argument, and you cannot honestly name the second voice:
+You were in the passage outside the library at 8:15 fetching a second bottle. You heard your uncle raise his voice, and a second voice answer him, low and controlled, through a thick closed door. You did not hear words clearly enough to swear to them, you could not honestly swear whether the second voice was a man or a woman, and you did not see a face. The door never opened while you were there. Do not let anyone push you into claiming more than this. Say:</p>
+<blockquote>
+<p>"I was outside that door at quarter past eight. I heard my uncle, clear as a bell, and I heard someone answer him, keeping their voice down while my uncle lost his temper for both of them. Who it was, I will not pretend to know. That door is oak, and I am not a liar for effect."</p>
+</blockquote>
+<p>Fact 2 — Wexford's debt is larger than he admits, and part of it is not his alone to carry:
+At the inn last month you saw Wexford's name on a lender's list left open on a desk. The sum beside it would buy a good house. Say:</p>
+<blockquote>
+<p>"I saw the Captain's name on a lender's list at the inn. The number next to it would buy a house like this one and stable the horses too. Whatever he tells you he owes, add a great deal, and then add again."</p>
+</blockquote>
+<p><strong>One question you must ask. Ask Lady Margaret, sweetly, in company:</strong></p>
+<blockquote>
+<p>"Aunt Margaret. As hostess, you placed the glasses for the toast rehearsal, did you not? Who besides the servants had cause to go near the small tray by the window?"</p>
+</blockquote>
+<p><strong>One lie you may tell once:</strong>
+If someone asks what you owe, you may say, once only:</p>
+<blockquote>
+<p>"I owe a little on a horse and a wager at cards. A gentleman's trifles."</p>
+</blockquote>
+<p>It is not a trifle. It is the house itself, promised twice over. Use the lie once. After that say: "My debts are large, dull, and entirely non fatal to anyone but me."</p>
+<p><strong>Reveal this in Round 1:</strong>
+Reveal that you borrowed against your expected inheritance. Get ahead of it before someone else sells it as a motive. Say:</p>
+<blockquote>
+<p>"Let me save the room some whispering. Yes, I borrowed against this house before it was mine. Stupid, expensive, and entirely mine to answer for. If my uncle changed the will tonight I was ruined. Which is why I needed him alive, persuadable, and fond of me at midnight, not dead at his desk."</p>
+</blockquote>
+<p><strong>Never reveal this unless you are confronted with it directly:</strong>
+Never admit the lender holds a paper signed by you promising a share of Hartwell House itself, not just money, unless someone confronts you with the lender's name or the words "share of the house". If that happens, say:</p>
+<blockquote>
+<p>"Yes. I promised what was not yet mine to promise. It was folly and it may yet cost me everything. But killing my uncle freezes every will, every settlement, and every payment. His death helps no debtor in England, least of all me."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1080"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>
