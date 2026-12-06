@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Silas Crowe — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Mr. Silas Crowe — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Mr. Silas Crowe</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<h2>Card B — Round 1: Secrets Surface</h2>
+<p><em>Open after the murder is announced. A client is dead. His papers are now the most dangerous objects in the house, and several of them are in your handwriting. Speak slowly. Choose every word.</em></p>
+<p><strong>Two facts you know.</strong></p>
+<p>Fact 1 — Lord Hartwell changed his habits today:
+Lord Hartwell sent for you at five o'clock this afternoon, before the ball. He was agitated by a letter he had received. He gave you an instruction about the midnight announcement and then withdrew it, twice, in ten minutes. You will not say what the instruction was in Round 1. Say only:</p>
+<blockquote>
+<p>"I attended Lord Hartwell at five o'clock today, at his request. He had received a letter and he was not himself. He gave me an instruction about tonight, and withdrew it, and gave it again. A man in that state does not have one enemy in a room. He has a room full of consequences."</p>
+</blockquote>
+<p>Fact 2 — The announcement was never only about a marriage:
+The midnight announcement concerned the will as well as the engagement. Everyone waiting only for a wedding blessing misunderstood the evening. Say:</p>
+<blockquote>
+<p>"Midnight was never only a marriage. The will was to be spoken of tonight, in terms, in front of witnesses. Half this room stood to gain or lose a home at twelve o'clock. Let us at least accuse one another about the right announcement."</p>
+</blockquote>
+<p><strong>One question you must ask. Ask Miss Clara Hartwell, formally, so the room hears both the question and the answer:</strong></p>
+<blockquote>
+<p>"Miss Hartwell. To your knowledge, did your uncle today receive any letter concerning your marriage, and if so, have you seen it, or any part of it, with your own eyes?"</p>
+</blockquote>
+<p>Her answer matters legally. If she has seen a piece of it, the letter exists in pieces, and pieces can be produced.</p>
+<p><strong>One lie you may tell once:</strong>
+If someone asks you directly how many wills you drafted for Lord Hartwell, you may say, once only:</p>
+<blockquote>
+<p>"A solicitor drafts many papers in twenty years. The will that matters is the will that is signed and witnessed. There is, in law, only ever one of those."</p>
+</blockquote>
+<p>It is a lie by omission, and a good one, because Clara has already seen two documents if she speaks. Use it once. After that, if pressed again, say: "I will answer for the papers in Round 2, when the papers themselves are before us."</p>
+<p><strong>Reveal this in Round 1:</strong>
+Reveal that a second, unsigned will exists, before Clara's sighting forces it out of you in a worse light. Frame it as ordinary practice. Say:</p>
+<blockquote>
+<p>"Since Miss Hartwell has spoken of two documents, I will save the room a gasp. An earlier draft and a later draft exist, as they do in every careful house. One is signed and witnessed and is the will in law. The other is a draft, unsigned, and in law it is waste paper. Gentlemen do not murder one another over waste paper."</p>
+</blockquote>
+<p>That last sentence is bravado. Half the room will not believe it. Say it anyway.</p>
+<p><strong>Never reveal this unless you are confronted with it directly:</strong>
+Never admit the signed will is not the one people assume it is, and never name the person provided for in the second will, unless someone confronts you with the will comparison in Evidence Drop 2 and asks you, in so many words, which document bears the signature and the date. If that happens, answer the document question exactly, and nothing beyond it. Say:</p>
+<blockquote>
+<p>"You are looking at the comparison. Read the dates and read the signature line, and do not ask me to perform surprise I do not feel. I drafted what I was instructed to draft, both times, and I witnessed what I was asked to witness. That is the whole of a solicitor's guilt, if guilt it is."</p>
+</blockquote>
+<hr />
+<p><strong>FIVE AT THE TABLE — Theo's paper.</strong> Theo Hartwell is in London, but his troubles are in your briefcase: you hold his signed IOU for a gambling debt, as his father's solicitor. It is a genuine red herring in your hands. Produce it or bury it as you think best, but know that the room may decide a man who profits from paper profits from any paper.</p></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="4634"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

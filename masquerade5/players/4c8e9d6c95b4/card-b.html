@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Captain James Wexford — Round 1 — Secrets Surface</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Captain James Wexford — Round 1 — Secrets Surface</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Captain James Wexford</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Round 1 — Secrets Surface.</strong> Open only when the host says Round 1.</p>
+<hr />
+<h2>Card B — Round 1: Secrets Surface</h2>
+<p><em>Open after the murder is announced. A dead patron, a dead engagement, and your debts do not die with him. Keep your voice level.</em></p>
+<p><strong>Two facts you know.</strong></p>
+<p>Fact 1 — Lord Hartwell kept his own glass apart:
+At the toast rehearsal, the servants set Lord Hartwell's crested glass on the small tray by the ballroom window, away from the other glasses. Everyone else drank from plain glasses. His glass is one of a pair, crest and silver rim; the other glass of the pair is kept in the ballroom cabinet. Say:</p>
+<blockquote>
+<p>"His glass sat apart, on the small tray by the window. One of a pair, crest and silver rim. No servant would mix it with ours. Whoever exchanged it for its twin did it on purpose, and knew which glass was his."</p>
+</blockquote>
+<p>Fact 2 — Someone owed, and was owed, in that library:
+A week ago Lord Hartwell lent you nothing, but he showed you, as a warning, a page listing money owed to the house by several names in this room. Your name was not the largest on it. Say:</p>
+<blockquote>
+<p>"I was not the only man in this room in debt to Hartwell House. I saw the page. My name was not at the top of it, whatever you think of me."</p>
+</blockquote>
+<p>Do not name the other names. You did not read them clearly. Do not invent them.</p>
+<p><strong>One question you must ask. Ask Mr. Theo Hartwell, where others can hear:</strong></p>
+<blockquote>
+<p>"Theo. If the will announced tonight is not the will you expect, what exactly do you lose? The house, the money, or only the expectation of both?"</p>
+</blockquote>
+<p><strong>One lie you may tell once:</strong>
+If someone asks about your debts, you may say, once only:</p>
+<blockquote>
+<p>"I owe a tailor's bill and a horse. Nothing that a season's economy would not cure."</p>
+</blockquote>
+<p>It is a lie by a very large margin. Use it once. After that, say: "My affairs are my own, and they are not poison."</p>
+<p><strong>Reveal this in Round 1:</strong>
+Reveal that Lord Hartwell had not yet signed any marriage settlement for you and Clara. Say:</p>
+<blockquote>
+<p>"There is no signed settlement. Words over brandy, yes. Ink, no. So spare me the speech about how I killed a man to collect money he had never signed over to me."</p>
+</blockquote>
+<p><strong>Never reveal this unless you are confronted with it directly:</strong>
+Never admit the hole in your war story, and never admit Lord Hartwell knew about it, unless someone confronts you with the bridge, the order to hold it, or Colonel Fairfax's name in connection with it. If that happens, say:</p>
+<blockquote>
+<p>"Yes. I was behind the line when the bridge fell. I have carried it every day since. Hartwell knew, and he used it to keep me grateful and quiet. That is a shame I live with. It is not a reason to hand a man poison in front of his own household."</p>
+</blockquote></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1403"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>

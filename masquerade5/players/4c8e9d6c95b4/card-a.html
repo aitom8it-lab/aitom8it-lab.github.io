@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Captain James Wexford — Arrival — before the Toast</title><style>
+body{font-family:Georgia,serif;margin:0;background:#faf7f2;color:#1c1917}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:22px} h2{font-size:18px} h3{font-size:16px}
+blockquote{border-left:3px solid #a8a29e;margin-left:0;padding-left:12px}
+table{border-collapse:collapse;width:100%;font-size:14px} td,th{border:1px solid #d6d3d1;padding:4px 6px}
+#gate{max-width:640px;margin:40px auto;padding:0 18px} input{font-size:18px;padding:10px;width:130px}
+button{font-size:18px;padding:10px 16px} .hidden{display:none}
+</style></head><body>
+<div id="gate"><h1>Captain James Wexford — Arrival — before the Toast</h1><p>This page is private. Enter the 4-digit code from your host's text.</p>
+<input id="pin" inputmode="numeric" maxlength="4" placeholder="Code"> <button onclick="go()">Open</button>
+<p id="err" style="color:#b91c1c"></p></div>
+<div id="content" class="wrap hidden"><h1>Captain James Wexford</h1>
+<p><strong>PRIVATE — this is your script only. Do not show your phone to another player.</strong></p>
+<p><strong>Arrival — before the Toast.</strong> Open now. Read in private.</p>
+<hr />
+<p>The approved fiancé. The war hero. The man who needs this marriage to pay his debts.</p>
+<p>Your personal goal tonight: Marry Clara, or at least leave this house with the engagement intact and your reputation clean enough to borrow again.</p>
+<hr />
+<h2>Card A — Arrival / The Toast</h2>
+<p><em>Open on arrival.</em></p>
+<p><strong>Read this aloud when you are introduced:</strong></p>
+<blockquote>
+<p>"Captain James Wexford, at your service. I have faced French guns with less ceremony than this ball. Tonight Lord Hartwell announces my engagement to Miss Clara Hartwell, and I count myself the luckiest man in the county."</p>
+</blockquote>
+<p><strong>Who you are, private:</strong>
+You are 29. You did serve. You were brave once, in one bad hour, and you have been dining out on that hour ever since. The fuller story has a hole in it: you were ordered to hold a bridge, and you were found behind the line when it was taken. No court proved anything. One man knows. Lord Hartwell knows.
+You owe money in three towns. The total would frighten Clara. This marriage, and Clara's dowry, settles every debt and buys you a respectable life. Without it, you are a handsome uniform with creditors at the door.
+You like Clara. That is the worst part. Liking her does not pay anyone.</p>
+<p>Say this if anyone praises your war record:</p>
+<blockquote>
+<p>"You are very kind. War is mostly waiting, and mud, and doing what the man next to you does. Let us talk of pleasanter things."</p>
+</blockquote>
+<p>Then change the subject. Fast.</p>
+<p><strong>Costume note:</strong> Dark jacket, any medal or ribbon you can find, white mask if you have one. Stand straight. You are selling posture as much as character.</p>
+<p><strong>One thing to find out tonight:</strong>
+Find out whether Lord Hartwell still means to announce the engagement at midnight, or whether the letter he received today has changed his mind. Ask Mr. Crowe, who would know, and watch whether Crowe answers as a friend or as a lawyer.</p>
+<p>Ask Crowe this, alone if you can:</p>
+<blockquote>
+<p>"Crowe. Plainly. Am I to be announced at midnight, or am I to be thanked for coming and shown the road?"</p>
+</blockquote>
+<hr />
+<p><strong>TONIGHT'S SMALLER PARTY — read first.</strong> Five of you are at Hartwell House tonight. The others are absent, and anything your cards say about them is about people who are NOT in the room: Theo is in London; Lady Margaret kept to her rooms after dinner (a letter from her is among the evidence); Dr Vale has retired for the night; Colonel Fairfax left at nine; Miss Marsh is in Bath. Speak of them as absent people. Nobody in this room is playing them, and none of them can be voted for.</p></div>
+<script>
+function go(){var p=document.getElementById('pin').value;
+if(p==="1403"){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');sessionStorage.setItem('k','1');}
+else{document.getElementById('err').textContent='That code did not match. Check your text from the host.';}}
+if(sessionStorage.getItem('k')==='1'){document.getElementById('gate').classList.add('hidden');document.getElementById('content').classList.remove('hidden');}
+</script></body></html>
