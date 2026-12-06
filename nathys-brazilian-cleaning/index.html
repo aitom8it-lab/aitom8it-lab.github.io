@@ -100,16 +100,16 @@
      read, and the bottom edge melts into the page. */
   .hero { position: relative; overflow: hidden; }
   .hero::before {
-    content: ""; position: absolute; inset: 0;
+    content: ""; position: absolute; inset: 0; opacity: .52;
     background-image: var(--hero-img); background-size: cover; background-position: center;
   }
   .hero::after {
     content: ""; position: absolute; inset: 0;
     background: linear-gradient(100deg,
-      color-mix(in srgb, var(--paper) 90%, transparent) 0%,
-      color-mix(in srgb, var(--paper) 78%, transparent) 46%,
-      color-mix(in srgb, var(--paper) 48%, transparent) 78%,
-      color-mix(in srgb, var(--paper) 42%, transparent) 100%);
+      color-mix(in srgb, var(--paper) 84%, transparent) 0%,
+      color-mix(in srgb, var(--paper) 52%, transparent) 46%,
+      color-mix(in srgb, var(--paper) 12%, transparent) 78%,
+      transparent 100%);
   }
   .hero-fade {
     position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 1;
@@ -182,7 +182,7 @@
 
 <section>
   <h2>About us</h2>
-  <p class="about">We are a Charlotte cleaning service for homes and offices. A house cleaning covers your kitchens, bathrooms, bedrooms, and living areas. We work in Charlotte and Matthews, and estimates are free, so you know what a cleaning costs before you book one.</p>
+  <p class="about">We are a Charlotte cleaning service for homes and offices. We work in Charlotte and Matthews, and estimates are free, so you know what a cleaning costs before you book one.</p>
 </section>
 
 <section id="faq">
