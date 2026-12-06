@@ -266,7 +266,8 @@
       var parts = [];
       var n = nameEl.value.trim();
       parts.push(n ? 'Hi, this is ' + n + '.' : 'Hi.');
-      parts.push('I would like to book an interior detail for a ' + svcEl.value.toLowerCase() + '.');
+      var svc = svcEl.value.toLowerCase();
+      parts.push(svc === 'not sure yet' ? 'I would like to book an interior detail. I am not sure of the vehicle size yet.' : 'I would like to book an interior detail for a ' + svc + '.');
       var d = detEl.value.trim();
       if (d) parts.push(d);
       btn.href = 'sms:17046261628?body=' + encodeURIComponent(parts.join(' '));

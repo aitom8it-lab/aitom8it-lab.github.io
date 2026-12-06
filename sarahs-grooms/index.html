@@ -262,7 +262,8 @@
       var parts = [];
       var n = nameEl.value.trim();
       parts.push(n ? 'Hi, this is ' + n + '.' : 'Hi.');
-      parts.push('I would like to book a ' + svcEl.value.toLowerCase() + ' appointment.');
+      var svc = svcEl.value.toLowerCase();
+      parts.push(svc === 'something else' ? 'I would like to book an appointment for something else.' : 'I would like to book a ' + svc + ' appointment.');
       var d = detEl.value.trim();
       if (d) parts.push(d);
       btn.href = 'sms:19802243104?body=' + encodeURIComponent(parts.join(' '));
