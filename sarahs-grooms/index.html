@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarah's Grooms | Dog Grooming in Northwest Charlotte | SPEC DEMO</title>
+<style>
+  :root {
+    --ink: #2a1e22;
+    --paper: #fbf6f4;
+    --surface: #ffffff;
+    --muted: #75636a;
+    --line: #eadbd9;
+    --accent: #b04a5a;
+    --accent-dark: #8f3545;
+    --accent-ink: #ffffff;
+    --bar: #33222a;
+    --font-body: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: "Avenir Next", "Trebuchet MS", Verdana, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f2e7e4;
+      --paper: #181114;
+      --surface: #231a1e;
+      --muted: #bfa7ad;
+      --line: #3d2c33;
+      --accent: #e07f92;
+      --accent-dark: #e07f92;
+      --bar: #0d080a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: var(--font-body); margin: 0; color: var(--ink); background: var(--paper); line-height: 1.6; }
+  a { color: var(--accent-dark); }
+  a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--accent); outline-offset: 2px;
+  }
+  .demo-bar { background: var(--bar); color: #fff; text-align: center; padding: 7px 12px; font-size: 13px; }
+  .site-head {
+    position: sticky; top: 0; z-index: 20; background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 16px;
+  }
+  .brand { font-family: var(--font-display); font-weight: 700; font-size: 19px; }
+  .contact-menu { position: relative; }
+  .contact-menu summary {
+    list-style: none; cursor: pointer; background: var(--accent); color: var(--accent-ink);
+    padding: 10px 20px; border-radius: 6px; font-size: 16px; font-weight: 600; min-height: 44px;
+    display: inline-flex; align-items: center;
+  }
+  @media (prefers-color-scheme: dark) { .contact-menu summary { color: #181114; } }
+  .contact-menu summary::-webkit-details-marker { display: none; }
+  .contact-menu .menu {
+    position: absolute; right: 0; top: calc(100% + 6px); background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; min-width: 190px; padding: 6px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.16); z-index: 30;
+  }
+  .contact-menu .menu a {
+    display: block; padding: 12px 14px; border-radius: 6px; text-decoration: none;
+    color: var(--ink); font-size: 16px;
+  }
+  .contact-menu .menu a:hover { background: var(--paper); }
+  .hero { padding: 52px 20px 32px; max-width: 760px; margin: 0 auto; }
+  .hero h1 { font-family: var(--font-display); font-size: 34px; line-height: 1.15; margin: 0 0 12px; max-width: 560px; }
+  .hero p { font-size: 18px; color: var(--muted); margin: 0 0 24px; max-width: 540px; }
+  .hero-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .quote-link { font-size: 16px; font-weight: 600; }
+  section { max-width: 760px; margin: 0 auto; padding: 26px 20px; }
+  h2 { font-family: var(--font-display); font-size: 24px; margin: 0 0 14px; }
+  .split { display: grid; gap: 18px; }
+  @media (min-width: 700px) { .split { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 42px; } }
+  .block { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px 22px; }
+  .block h3 { margin: 0 0 10px; font-size: 19px; font-family: var(--font-display); }
+  .block ul { list-style: none; margin: 0; padding: 0; }
+  .block li { padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .block li:last-child { border-bottom: none; }
+  .about { font-size: 17px; max-width: 620px; }
+  form { display: grid; gap: 14px; max-width: 560px; }
+  label { font-size: 15px; font-weight: 600; display: grid; gap: 6px; }
+  input, select, textarea {
+    font: inherit; font-size: 16px; padding: 12px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%;
+  }
+  .send-btn {
+    display: inline-block; text-align: center; background: var(--accent); color: var(--accent-ink);
+    padding: 14px 26px; border-radius: 6px; text-decoration: none; font-size: 17px; font-weight: 600;
+    min-height: 48px;
+  }
+  @media (prefers-color-scheme: dark) { .send-btn { color: #181114; } }
+  .form-note { font-size: 14px; color: var(--muted); margin: 0; }
+  .contact-block { font-size: 17px; line-height: 1.9; }
+  .contact-block .number { font-size: 22px; font-weight: 700; }
+  footer { padding: 30px 20px 40px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="demo-bar">SPEC DEMO. A preview built for Sarah's Grooms. This is not their live website.</div>
+
+<div class="site-head">
+  <div class="brand">Sarah's Grooms</div>
+  <details class="contact-menu">
+    <summary>Contact</summary>
+    <div class="menu">
+      <a href="tel:+19802243104">Call us</a>
+      <a href="sms:19802243104?body=Hi%2C%20I%20would%20like%20to%20book%20a%20grooming%20appointment.">Text us</a>
+    </div>
+  </details>
+</div>
+
+<header class="hero">
+  <h1>Calm, one-on-one dog grooming</h1>
+  <p>We groom dogs at home in Northwest Charlotte, near Northlake Mall, one dog at a time so your dog gets our full attention.</p>
+  <div class="hero-actions">
+    <details class="contact-menu">
+      <summary>Contact</summary>
+      <div class="menu">
+        <a href="tel:+19802243104">Call us</a>
+        <a href="sms:19802243104?body=Hi%2C%20I%20would%20like%20to%20book%20a%20grooming%20appointment.">Text us</a>
+      </div>
+    </details>
+    <a class="quote-link" href="#quote">Book an appointment</a>
+  </div>
+</header>
+
+<section>
+  <h2>What we offer</h2>
+  <div class="split">
+    <div class="block">
+      <h3>At our home studio</h3>
+      <ul>
+        <li>Bath and brush</li>
+        <li>Bath and haircut</li>
+        <li>De-shedding treatments</li>
+        <li>Add-on services</li>
+      </ul>
+    </div>
+    <div class="block">
+      <h3>N.E.A.T. Mobile, at your door</h3>
+      <ul>
+        <li>Nail trim and buff</li>
+        <li>Ear cleaning</li>
+        <li>Teeth brushing</li>
+        <li>Sani trim</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <p class="about">Grooming happens at our home in Northwest Charlotte, close to Northlake Mall. Nail trims come to you instead: our family-run N.E.A.T. Mobile service covers the Charlotte area.</p>
+</section>
+
+<section id="quote">
+  <h2>Book an appointment</h2>
+  <form id="quoteForm">
+    <label>Your name
+      <input type="text" id="qName" autocomplete="name">
+    </label>
+    <label>What does your dog need?
+      <select id="qService">
+        <option>Bath and brush</option>
+        <option>Bath and haircut</option>
+        <option>De-shedding treatment</option>
+        <option>Mobile nail trim</option>
+        <option>Something else</option>
+      </select>
+    </label>
+    <label>Tell us about your dog
+      <textarea id="qDetails" rows="3"></textarea>
+    </label>
+    <a class="send-btn" id="sendBtn" href="sms:19802243104?body=Hi%2C%20I%20would%20like%20to%20book%20a%20grooming%20appointment.">Send this request as a text</a>
+    <p class="form-note">Tapping send opens your Messages app with the request written out, addressed to us. You check it and press send there.</p>
+  </form>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p class="contact-block">
+    <a class="number" href="tel:+19802243104">(980) 224-3104</a><br>
+    Message us on Instagram <a href="https://www.instagram.com/sarahsgrooms">@sarahsgrooms</a><br>
+    Northwest Charlotte, near Northlake Mall
+  </p>
+</section>
+
+<footer>
+  Sarah's Grooms, Charlotte, NC<br>
+  SPEC DEMO. Built as a preview for the business. Not published by Sarah's Grooms.
+</footer>
+
+<script>
+  (function () {
+    var nameEl = document.getElementById('qName');
+    var svcEl = document.getElementById('qService');
+    var detEl = document.getElementById('qDetails');
+    var btn = document.getElementById('sendBtn');
+    function update() {
+      var parts = [];
+      var n = nameEl.value.trim();
+      parts.push(n ? 'Hi, this is ' + n + '.' : 'Hi.');
+      parts.push('I would like to book a ' + svcEl.value.toLowerCase() + ' appointment.');
+      var d = detEl.value.trim();
+      if (d) parts.push(d);
+      btn.href = 'sms:19802243104?body=' + encodeURIComponent(parts.join(' '));
+    }
+    [nameEl, svcEl, detEl].forEach(function (el) {
+      el.addEventListener('input', update);
+      el.addEventListener('change', update);
+    });
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      update();
+      window.location.href = btn.href;
+    });
+    update();
+  })();
+</script>
+</body>
+</html>

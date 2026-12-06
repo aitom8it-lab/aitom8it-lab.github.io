@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean Whips of the Carolinas | Mobile Interior Detailing in Charlotte | SPEC DEMO</title>
+<style>
+  :root {
+    --ink: #191d20;
+    --paper: #f4f5f5;
+    --surface: #ffffff;
+    --muted: #59636a;
+    --line: #d8dde0;
+    --accent: #37474f;
+    --accent-deep: #141a1e;
+    --accent-ink: #ffffff;
+    --bar: #141a1e;
+    --font-body: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: "Avenir Next", "Trebuchet MS", Verdana, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eceff1;
+      --paper: #121517;
+      --surface: #1b2023;
+      --muted: #a3adb3;
+      --line: #333a3e;
+      --accent: #90a4ae;
+      --accent-deep: #05070a;
+      --bar: #05070a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: var(--font-body); margin: 0; color: var(--ink); background: var(--paper); line-height: 1.6; }
+  a { color: var(--accent); }
+  a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--accent); outline-offset: 2px;
+  }
+  .demo-bar { background: var(--bar); color: #fff; text-align: center; padding: 7px 12px; font-size: 13px; }
+  .site-head {
+    position: sticky; top: 0; z-index: 20; background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 16px;
+  }
+  .brand { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+  .contact-menu { position: relative; }
+  .contact-menu summary {
+    list-style: none; cursor: pointer; background: var(--accent); color: var(--accent-ink);
+    padding: 10px 20px; border-radius: 6px; font-size: 16px; font-weight: 600; min-height: 44px;
+    display: inline-flex; align-items: center;
+  }
+  .contact-menu summary::-webkit-details-marker { display: none; }
+  .contact-menu .menu {
+    position: absolute; right: 0; top: calc(100% + 6px); background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; min-width: 190px; padding: 6px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.16); z-index: 30;
+  }
+  .contact-menu .menu a {
+    display: block; padding: 12px 14px; border-radius: 6px; text-decoration: none;
+    color: var(--ink); font-size: 16px;
+  }
+  .contact-menu .menu a:hover { background: var(--paper); }
+  .hero { background: var(--accent-deep); color: #fff; padding: 52px 20px 44px; }
+  .hero-inner { max-width: 760px; margin: 0 auto; }
+  .hero h1 { font-family: var(--font-display); font-size: 34px; line-height: 1.15; margin: 0 0 12px; max-width: 560px; }
+  .hero p { font-size: 18px; margin: 0 0 26px; max-width: 540px; opacity: 0.92; }
+  .hero .contact-menu summary { background: #ffffff; color: var(--accent-deep); }
+  .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .hero .quote-link { color: #fff; font-weight: 600; font-size: 16px; }
+  @media (prefers-color-scheme: dark) {
+    .hero { color: #eceff1; }
+    .hero .contact-menu summary { background: #eceff1; color: #05070a; }
+    .hero .quote-link { color: #eceff1; }
+  }
+  section { max-width: 760px; margin: 0 auto; padding: 26px 20px; }
+  h2 { font-family: var(--font-display); font-size: 24px; margin: 0 0 14px; }
+  .svc-list { list-style: none; margin: 0; padding: 0; }
+  .svc-list li { padding: 11px 2px; border-bottom: 1px solid var(--line); font-size: 17px; }
+  @media (min-width: 640px) {
+    .svc-list { columns: 2; column-gap: 44px; }
+    .svc-list li { break-inside: avoid; }
+    .hero h1 { font-size: 42px; }
+  }
+  .prices { font-size: 17px; max-width: 620px; }
+  .about { font-size: 17px; max-width: 620px; }
+  form { display: grid; gap: 14px; max-width: 560px; }
+  label { font-size: 15px; font-weight: 600; display: grid; gap: 6px; }
+  input, select, textarea {
+    font: inherit; font-size: 16px; padding: 12px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%;
+  }
+  .send-btn {
+    display: inline-block; text-align: center; background: var(--accent); color: var(--accent-ink);
+    padding: 14px 26px; border-radius: 6px; text-decoration: none; font-size: 17px; font-weight: 600;
+    min-height: 48px;
+  }
+  @media (prefers-color-scheme: dark) { .send-btn { color: #121517; } }
+  .form-note { font-size: 14px; color: var(--muted); margin: 0; }
+  .contact-block { font-size: 17px; line-height: 1.9; }
+  .contact-block .number { font-size: 22px; font-weight: 700; }
+  footer { padding: 30px 20px 40px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="demo-bar">SPEC DEMO. A preview built for Clean Whips of the Carolinas. This is not their live website.</div>
+
+<div class="site-head">
+  <div class="brand">Clean Whips of the Carolinas</div>
+  <details class="contact-menu">
+    <summary>Contact</summary>
+    <div class="menu">
+      <a href="tel:+17046261628">Call us</a>
+      <a href="sms:17046261628?body=Hi%2C%20I%20would%20like%20to%20book%20an%20interior%20detail.">Text us</a>
+    </div>
+  </details>
+</div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Interior detailing that comes to you</h1>
+    <p>We clean car interiors across Charlotte, from a full vacuum and steam treatment to carpet and upholstery shampoo.</p>
+    <div class="hero-actions">
+      <details class="contact-menu">
+        <summary>Contact</summary>
+        <div class="menu">
+          <a href="tel:+17046261628">Call us</a>
+          <a href="sms:17046261628?body=Hi%2C%20I%20would%20like%20to%20book%20an%20interior%20detail.">Text us</a>
+        </div>
+      </details>
+      <a class="quote-link" href="#quote">Request a quote</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>What an interior detail includes</h2>
+  <ul class="svc-list">
+    <li>Full vacuum</li>
+    <li>Vent treatment</li>
+    <li>Steam treatment</li>
+    <li>Headliner cleaning</li>
+    <li>Carpet shampoo</li>
+    <li>Upholstery shampoo or leather treatment</li>
+    <li>Steam-treated doors and panels</li>
+    <li>Full interior cleaning</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Starting prices</h2>
+  <p class="prices">Interior details start at $100 for small vehicles, $120 for mid-size vehicles, and $150 for large vehicles.</p>
+</section>
+
+<section id="quote">
+  <h2>Request a quote</h2>
+  <form id="quoteForm">
+    <label>Your name
+      <input type="text" id="qName" autocomplete="name">
+    </label>
+    <label>Vehicle size
+      <select id="qService">
+        <option>Small vehicle</option>
+        <option>Mid-size vehicle</option>
+        <option>Large vehicle</option>
+        <option>Not sure yet</option>
+      </select>
+    </label>
+    <label>Anything we should know?
+      <textarea id="qDetails" rows="3"></textarea>
+    </label>
+    <a class="send-btn" id="sendBtn" href="sms:17046261628?body=Hi%2C%20I%20would%20like%20to%20book%20an%20interior%20detail.">Send this request as a text</a>
+    <p class="form-note">Tapping send opens your Messages app with the request written out, addressed to us. You check it and press send there.</p>
+  </form>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p class="contact-block">
+    <a class="number" href="tel:+17046261628">(704) 626-1628</a><br>
+    Message us on Instagram <a href="https://www.instagram.com/cleanwhipsofthecarolinas">@cleanwhipsofthecarolinas</a><br>
+    Mobile service in the Charlotte area
+  </p>
+</section>
+
+<footer>
+  Clean Whips of the Carolinas, Charlotte, NC<br>
+  SPEC DEMO. Built as a preview for the business. Not published by Clean Whips of the Carolinas.
+</footer>
+
+<script>
+  (function () {
+    var nameEl = document.getElementById('qName');
+    var svcEl = document.getElementById('qService');
+    var detEl = document.getElementById('qDetails');
+    var btn = document.getElementById('sendBtn');
+    function update() {
+      var parts = [];
+      var n = nameEl.value.trim();
+      parts.push(n ? 'Hi, this is ' + n + '.' : 'Hi.');
+      parts.push('I would like to book an interior detail for a ' + svcEl.value.toLowerCase() + '.');
+      var d = detEl.value.trim();
+      if (d) parts.push(d);
+      btn.href = 'sms:17046261628?body=' + encodeURIComponent(parts.join(' '));
+    }
+    [nameEl, svcEl, detEl].forEach(function (el) {
+      el.addEventListener('input', update);
+      el.addEventListener('change', update);
+    });
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      update();
+      window.location.href = btn.href;
+    });
+    update();
+  })();
+</script>
+</body>
+</html>

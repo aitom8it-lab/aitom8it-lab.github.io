@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robles Corp | Interior Painting in Charlotte | SPEC DEMO</title>
+<style>
+  :root {
+    --ink: #1e2420;
+    --paper: #f6f7f4;
+    --surface: #ffffff;
+    --muted: #5c665e;
+    --line: #d9ded6;
+    --accent: #2e5339;
+    --accent-dark: #21402b;
+    --accent-ink: #ffffff;
+    --bar: #1c2b21;
+    --font-body: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display: Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e9efe9;
+      --paper: #131713;
+      --surface: #1c211c;
+      --muted: #a5b1a5;
+      --line: #333b33;
+      --accent: #6fae82;
+      --accent-dark: #6fae82;
+      --bar: #0a0d0a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: var(--font-body); margin: 0; color: var(--ink); background: var(--paper); line-height: 1.6; }
+  a { color: var(--accent-dark); }
+  a:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--accent); outline-offset: 2px;
+  }
+  .demo-bar { background: var(--bar); color: #fff; text-align: center; padding: 7px 12px; font-size: 13px; }
+  .site-head {
+    position: sticky; top: 0; z-index: 20; background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 16px;
+  }
+  .brand { font-family: var(--font-display); font-weight: 700; font-size: 19px; }
+  .contact-menu { position: relative; }
+  .contact-menu summary {
+    list-style: none; cursor: pointer; background: var(--accent); color: var(--accent-ink);
+    padding: 10px 20px; border-radius: 6px; font-size: 16px; font-weight: 600; min-height: 44px;
+    display: inline-flex; align-items: center; font-family: var(--font-body);
+  }
+  @media (prefers-color-scheme: dark) { .contact-menu summary { color: #131713; } }
+  .contact-menu summary::-webkit-details-marker { display: none; }
+  .contact-menu .menu {
+    position: absolute; right: 0; top: calc(100% + 6px); background: var(--surface);
+    border: 1px solid var(--line); border-radius: 8px; min-width: 190px; padding: 6px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.16); z-index: 30;
+  }
+  .contact-menu .menu a {
+    display: block; padding: 12px 14px; border-radius: 6px; text-decoration: none;
+    color: var(--ink); font-size: 16px;
+  }
+  .contact-menu .menu a:hover { background: var(--paper); }
+  .hero { text-align: center; padding: 56px 20px 36px; max-width: 720px; margin: 0 auto; }
+  .hero h1 { font-family: var(--font-display); font-size: 34px; line-height: 1.18; margin: 0 auto 12px; max-width: 560px; }
+  .hero p { font-size: 18px; color: var(--muted); margin: 0 auto 26px; max-width: 520px; }
+  .hero-actions { display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .quote-link { font-size: 16px; font-weight: 600; }
+  section { max-width: 760px; margin: 0 auto; padding: 26px 20px; }
+  h2 { font-family: var(--font-display); font-size: 24px; margin: 0 0 14px; }
+  .svc-list { list-style: none; margin: 0; padding: 0; }
+  .svc-list li { padding: 11px 2px; border-bottom: 1px solid var(--line); font-size: 17px; }
+  @media (min-width: 640px) {
+    .svc-list { columns: 2; column-gap: 44px; }
+    .svc-list li { break-inside: avoid; }
+    .hero h1 { font-size: 42px; }
+  }
+  .about { font-size: 17px; max-width: 620px; }
+  form { display: grid; gap: 14px; max-width: 560px; }
+  label { font-size: 15px; font-weight: 600; display: grid; gap: 6px; }
+  input, select, textarea {
+    font: inherit; font-size: 16px; padding: 12px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--surface); color: var(--ink); width: 100%;
+  }
+  .send-btn {
+    display: inline-block; text-align: center; background: var(--accent); color: var(--accent-ink);
+    padding: 14px 26px; border-radius: 6px; text-decoration: none; font-size: 17px; font-weight: 600;
+    min-height: 48px;
+  }
+  @media (prefers-color-scheme: dark) { .send-btn { color: #131713; } }
+  .form-note { font-size: 14px; color: var(--muted); margin: 0; }
+  .contact-block { font-size: 17px; line-height: 1.9; }
+  .contact-block .number { font-size: 22px; font-weight: 700; }
+  footer { padding: 30px 20px 40px; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="demo-bar">SPEC DEMO. A preview built for Robles Corp. This is not their live website.</div>
+
+<div class="site-head">
+  <div class="brand">Robles Corp</div>
+  <details class="contact-menu">
+    <summary>Contact</summary>
+    <div class="menu">
+      <a href="tel:+19802922550">Call us</a>
+      <a href="sms:19802922550?body=Hi%2C%20I%20would%20like%20a%20free%20estimate%20for%20a%20painting%20project.">Text us</a>
+    </div>
+  </details>
+</div>
+
+<header class="hero">
+  <h1>Interior painting, done with care</h1>
+  <p>We paint homes across Charlotte and the surrounding areas, and we treat working in your home as a privilege, not a right.</p>
+  <div class="hero-actions">
+    <details class="contact-menu">
+      <summary>Contact</summary>
+      <div class="menu">
+        <a href="tel:+19802922550">Call us</a>
+        <a href="sms:19802922550?body=Hi%2C%20I%20would%20like%20a%20free%20estimate%20for%20a%20painting%20project.">Text us</a>
+      </div>
+    </details>
+    <a class="quote-link" href="#quote">Get a free estimate</a>
+  </div>
+</header>
+
+<section>
+  <h2>What we do</h2>
+  <ul class="svc-list">
+    <li>Interior painting: ceilings, walls, and trim</li>
+    <li>Doors, baseboards, and doorframes</li>
+    <li>Crown molding</li>
+    <li>Color consultation</li>
+    <li>Drywall repair</li>
+    <li>Popcorn ceiling removal</li>
+    <li>Repainting, same color or a change</li>
+    <li>New construction painting</li>
+  </ul>
+</section>
+
+<section>
+  <h2>How we work</h2>
+  <p class="about">We take special care of your belongings, we never leave a mess, and we clean up after ourselves. Estimates are free, and we show up when we say we will.</p>
+</section>
+
+<section id="quote">
+  <h2>Request a free estimate</h2>
+  <form id="quoteForm">
+    <label>Your name
+      <input type="text" id="qName" autocomplete="name">
+    </label>
+    <label>What do you need?
+      <select id="qService">
+        <option>Interior painting</option>
+        <option>Color consultation</option>
+        <option>Drywall repair</option>
+        <option>Popcorn ceiling removal</option>
+        <option>Something else</option>
+      </select>
+    </label>
+    <label>Anything we should know?
+      <textarea id="qDetails" rows="3"></textarea>
+    </label>
+    <a class="send-btn" id="sendBtn" href="sms:19802922550?body=Hi%2C%20I%20would%20like%20a%20free%20estimate%20for%20a%20painting%20project.">Send this request as a text</a>
+    <p class="form-note">Tapping send opens your Messages app with the request written out, addressed to us. You check it and press send there.</p>
+  </form>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p class="contact-block">
+    <a class="number" href="tel:+19802922550">(980) 292-2550</a><br>
+    Message us on Instagram <a href="https://www.instagram.com/robles.corp">@robles.corp</a><br>
+    Serving Charlotte, NC and surrounding areas. Se habla español.
+  </p>
+</section>
+
+<footer>
+  Robles Corp, Charlotte, NC<br>
+  SPEC DEMO. Built as a preview for the business. Not published by Robles Corp.
+</footer>
+
+<script>
+  (function () {
+    var nameEl = document.getElementById('qName');
+    var svcEl = document.getElementById('qService');
+    var detEl = document.getElementById('qDetails');
+    var btn = document.getElementById('sendBtn');
+    function update() {
+      var parts = [];
+      var n = nameEl.value.trim();
+      parts.push(n ? 'Hi, this is ' + n + '.' : 'Hi.');
+      parts.push('I would like a free estimate for ' + svcEl.value.toLowerCase() + '.');
+      var d = detEl.value.trim();
+      if (d) parts.push(d);
+      btn.href = 'sms:19802922550?body=' + encodeURIComponent(parts.join(' '));
+    }
+    [nameEl, svcEl, detEl].forEach(function (el) {
+      el.addEventListener('input', update);
+      el.addEventListener('change', update);
+    });
+    document.getElementById('quoteForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      update();
+      window.location.href = btn.href;
+    });
+    update();
+  })();
+</script>
+</body>
+</html>
