@@ -101,16 +101,16 @@
      read, and the bottom edge melts into the page. */
   .hero { position: relative; overflow: hidden; }
   .hero::before {
-    content: ""; position: absolute; inset: 0;
+    content: ""; position: absolute; inset: 0; opacity: .52;
     background-image: var(--hero-img); background-size: cover; background-position: center;
   }
   .hero::after {
     content: ""; position: absolute; inset: 0;
     background: linear-gradient(100deg,
-      color-mix(in srgb, var(--paper) 90%, transparent) 0%,
-      color-mix(in srgb, var(--paper) 78%, transparent) 46%,
-      color-mix(in srgb, var(--paper) 48%, transparent) 78%,
-      color-mix(in srgb, var(--paper) 42%, transparent) 100%);
+      color-mix(in srgb, var(--paper) 84%, transparent) 0%,
+      color-mix(in srgb, var(--paper) 52%, transparent) 46%,
+      color-mix(in srgb, var(--paper) 12%, transparent) 78%,
+      transparent 100%);
   }
   .hero-fade {
     position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 1;
@@ -151,7 +151,7 @@
 <header class="hero">
  <div class="hero-inner">
   <h1>Clean spaces, brighter days</h1>
-  <p>We clean houses, apartments, and offices in Charlotte and the surrounding area. Your home, our care.</p>
+  <p>We clean houses, apartments, and offices in Charlotte and the surrounding area.</p>
   <div class="hero-actions">
     <details class="contact-menu">
       <summary>Contact</summary>
